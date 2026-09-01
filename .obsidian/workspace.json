@@ -4,17 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "91e51469203964aa",
+        "id": "e890e0662e2a889d",
         "type": "tabs",
         "children": [
           {
-            "id": "9a5b03080fa2a862",
+            "id": "5408b361dc04a873",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "type": "markdown",
+              "state": {
+                "file": "Specializations/Advanced Embedded Linux Development Specialization/01 Course Notes/01 Linux System Programming and Introduction to Buildroot/01 Linux System Programming and Introduction to Buildroot.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "01 Linux System Programming and Introduction to Buildroot"
             }
           }
         ]
@@ -37,7 +41,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "Files"
@@ -179,36 +185,44 @@
       "bases:Create new base": false
     }
   },
-  "active": "9a5b03080fa2a862",
+  "active": "5408b361dc04a873",
   "lastOpenFiles": [
-    "Specializations/Real-Time Embedded Systems Specialization/1. Real-Time Embedded Systems Concepts and Practices/Real-Time Fundamentals and Architecture Styles.md",
+    "Specializations/Advanced Embedded Linux Development Specialization/01 Course Notes/01 Linux System Programming and Introduction to Buildroot/01 Linux System Programming and Introduction to Buildroot.md",
+    "Specializations/Advanced Embedded Linux Development Specialization/01 Course Notes/01 Linux System Programming and Introduction to Buildroot",
+    "Specializations/Advanced Embedded Linux Development Specialization/Learning Workflow.md",
+    "Specializations/Advanced Embedded Linux Development Specialization/0. Specialization Overview.md",
+    "Specializations/Advanced Embedded Linux Development Specialization/12 Assessments & Recall/Manual Review Queue.md",
+    "Specializations/Advanced Embedded Linux Development Specialization/00 MOCs/Yocto MOC.md",
+    "Specializations/Advanced Embedded Linux Development Specialization/00 MOCs/Networking & IPC MOC.md",
+    "Specializations/Advanced Embedded Linux Development Specialization/00 MOCs/Linux System Programming MOC.md",
+    "Specializations/Advanced Embedded Linux Development Specialization/00 MOCs/Linux Kernel MOC.md",
+    "Specializations/Advanced Embedded Linux Development Specialization/00 MOCs/Embedded Linux Mastery MOC.md",
+    "Specializations/Advanced Embedded Linux Development Specialization/00 MOCs/Debugging MOC.md",
+    "Specializations/Advanced Embedded Linux Development Specialization/00 MOCs/Buildroot MOC.md",
+    "Specializations/Advanced Embedded Linux Development Specialization/Inbox",
+    "Specializations/Advanced Embedded Linux Development Specialization/13 Interview & Engineering Scenarios",
+    "Specializations/Advanced Embedded Linux Development Specialization/11 Projects",
+    "Specializations/Advanced Embedded Linux Development Specialization/10 Networking & IPC",
+    "Specializations/Advanced Embedded Linux Development Specialization/09 Yocto",
+    "Specializations/Advanced Embedded Linux Development Specialization/08 Buildroot",
+    "Specializations/Advanced Embedded Linux Development Specialization/07 Kernel & Drivers",
+    "Specializations/Advanced Embedded Linux Development Specialization/06 Debugging",
+    "Specializations/Advanced Embedded Linux Development Specialization/05 Labs & Experiments",
+    "Specializations/Advanced Embedded Linux Development Specialization/Templates/Map of Content Template.md",
+    "Specializations/Advanced Embedded Linux Development Specialization/Templates/Project Application Template.md",
+    "Specializations/Advanced Embedded Linux Development Specialization/Templates/Flashcard Recall Template.md",
+    "Specializations/Advanced Embedded Linux Development Specialization/Templates/Assessment Template.md",
+    "Specializations/Advanced Embedded Linux Development Specialization/Templates/Debugging Case Template.md",
+    "Specializations/Advanced Embedded Linux Development Specialization/Templates/Experiment Lab Template.md",
+    "Specializations/Advanced Embedded Linux Development Specialization/Templates/Command Tool Reference Template.md",
+    "Specializations/Advanced Embedded Linux Development Specialization/Templates/Procedure Note Template.md",
+    "Specializations/Advanced Embedded Linux Development Specialization/Templates/Concept Note Template.md",
+    "Specializations/Advanced Embedded Linux Development Specialization/Templates/Course Source Note Template.md",
+    "Specializations/Advanced Embedded Linux Development Specialization/_scripts/README.md",
+    "AGENTS.md",
     "Specializations/Real-Time Embedded Systems Specialization/1. Real-Time Embedded Systems Concepts and Practices/0. Course Overview.md",
-    "Specializations/Real-Time Embedded Systems Specialization/1. Real-Time Embedded Systems Concepts and Practices/concepts/Dispatch.md",
-    "Specializations/Real-Time Embedded Systems Specialization/1. Real-Time Embedded Systems Concepts and Practices/concepts/Flynn's Taxonomy.md",
-    "Specializations/Real-Time Embedded Systems Specialization/1. Real-Time Embedded Systems Concepts and Practices/concepts/Basics of Threads (pthread).md.tmp.13680.396347177946",
-    "Specializations/Real-Time Embedded Systems Specialization/1. Real-Time Embedded Systems Concepts and Practices/concepts/Kernel Task.md",
-    "Specializations/Real-Time Embedded Systems Specialization/1. Real-Time Embedded Systems Concepts and Practices/concepts/Context Switch.md",
-    "Specializations/Real-Time Embedded Systems Specialization/1. Real-Time Embedded Systems Concepts and Practices/concepts/Flynn's Taxonomy.md.tmp.13680.1fad718c598d",
-    "Specializations/Real-Time Embedded Systems Specialization/1. Real-Time Embedded Systems Concepts and Practices/concepts/Basics of Threads (pthread).md",
-    "Specializations/Real-Time Embedded Systems Specialization/1. Real-Time Embedded Systems Concepts and Practices/concepts/AMP.md",
-    "Specializations/Real-Time Embedded Systems Specialization/1. Real-Time Embedded Systems Concepts and Practices/concepts/preemption.md",
-    "Specializations/Real-Time Embedded Systems Specialization/1. Real-Time Embedded Systems Concepts and Practices/concepts/RTP or Process.md",
-    "Specializations/Real-Time Embedded Systems Specialization/1. Real-Time Embedded Systems Concepts and Practices/concepts/SMP.md",
-    "Specializations/Real-Time Embedded Systems Specialization/1. Real-Time Embedded Systems Concepts and Practices/concepts/NUMA.md",
-    "Specializations/Real-Time Embedded Systems Specialization/1. Real-Time Embedded Systems Concepts and Practices/concepts/NUMA.md.tmp.13680.d20c37c7b010",
-    "Specializations/Real-Time Embedded Systems Specialization/1. Real-Time Embedded Systems Concepts and Practices/concepts/SMT.md.tmp.13680.5853d926b4d5",
-    "Specializations/Real-Time Embedded Systems Specialization/1. Real-Time Embedded Systems Concepts and Practices/concepts/SMP.md.tmp.13680.1905b8dfea83",
-    "Specializations/Real-Time Embedded Systems Specialization/1. Real-Time Embedded Systems Concepts and Practices/concepts/AMP.md.tmp.13680.36f0e1112c94",
-    "Specializations/Real-Time Embedded Systems Specialization/1. Real-Time Embedded Systems Concepts and Practices/concepts/Dispatch.md.tmp.13680.edb36f5787ee",
-    "Specializations/Real-Time Embedded Systems Specialization/1. Real-Time Embedded Systems Concepts and Practices/concepts/Context Switch.md.tmp.13680.09d057fcec6d",
-    "Specializations/Real-Time Embedded Systems Specialization/1. Real-Time Embedded Systems Concepts and Practices/concepts/preemption.md.tmp.13680.3ad3c8f89f8c",
-    "Specializations/Real-Time Embedded Systems Specialization/1. Real-Time Embedded Systems Concepts and Practices/concepts/RTP or Process.md.tmp.13680.6aad2d3dc786",
+    "Untitled.md",
     "Specializations/Real-Time Embedded Systems Specialization/0. Specialization Overview.md",
-    "Specializations/Real-Time Embedded Systems Specialization/1. Real-Time Embedded Systems Concepts and Practices/assets/flynns_computer_architecture_taxonomy.png",
-    "Specializations/Real-Time Embedded Systems Specialization/1. Real-Time Embedded Systems Concepts and Practices/concepts/SMT.md",
-    "preempted.md",
-    "resources/Lectures.md",
-    "week-2-.md",
-    "README.md"
+    "Specializations/Real-Time Embedded Systems Specialization/1. Real-Time Embedded Systems Concepts and Practices/assets/flynns_computer_architecture_taxonomy.png"
   ]
 }
